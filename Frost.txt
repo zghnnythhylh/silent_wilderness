@@ -1,6 +1,6 @@
 ! Title: Frost
-! Version: 1.1.1
-! Homepage: https://gitee.com/study-ly137/frost
+! Version: 1.1.2
+! Homepage: https://github.com/zghnnythhylh/silent_wilderness/blob/Frost
 ! License: https://gitee.com/study-ly137/frost/blob/master/LICENSE
 !
 ###oml2d-stage
@@ -754,6 +754,19 @@ zonghe.hao.360.cn##.feed-wrap
 zonghe.hao.360.cn##.infoflow-channel.main-right.column
 zonghe.hao.360.cn##.left-side
 zy.21cnjy.com###wrap > div.main.container:last-child > aside.sidebar:last-child > div.widget.widget_image_ad:first-child
+young.hao.360.com###rightFloor
+young.hao.360.com##._container_tinwr_1
+young.hao.360.com###root > div.layout.expand.false > aside._sidebar_1a61o_1:nth-child(2) > div._container_1a61o_23 > div._body_1a61o_33:nth-child(2) > nav:last-child > a._navItem_1a61o_53._active_1a61o_88:nth-child(3)
+young.hao.360.com###root > div.layout.expand.false > aside._sidebar_1a61o_1:nth-child(2) > div._container_1a61o_23 > div._body_1a61o_33:nth-child(2) > nav:last-child > a._navItem_1a61o_53:nth-child(3)
+zhuanlan.zhihu.com###root > div.App > main.App-main:nth-child(5) > div.Post-content > div.css-kjzwqj:nth-child(3) > div.css-1ni4jcm:last-child > div.css-18888ld:last-child
+outlook.live.com###owaBuyMicrosoft365Btn_container
+sohu.com###articleAllsee
+news.qq.com##div:last-child > div.qqcom-modal-mask
+sohu.com###right-side-bar
+adguard.info###app > main.main:nth-child(4) > section.test > div.page-block > div.container.container--10 > div.test__in > div.test__result:nth-child(2) > div.test-result > div.test-result__item:first-child > div > div.test-card > div.test-card__main:nth-child(4) > div.test-card__content:last-child > div.test-card__upgrade:last-child
+bilibili.com##.floor-card, .single-card
+bilibili.com##.floor-single-card
+bilibili.com##.floor-single-card
 !
 @@||ai.gitee.com^$document
 @@||api.deepseek.com^$document
@@ -773,6 +786,7 @@ zy.21cnjy.com###wrap > div.main.container:last-child > aside.sidebar:last-child 
 @@||www.icloud.com.cn^$document
 @@||www.icloud.com^$document
 @@||www.kuaishou.com^$document
+@@||launchosapp.com^$document
 ||012edddcedhkllfjj.jumpbc.chuairan.com^$document
 ||2345.$all
 ||3dmgame.$all
